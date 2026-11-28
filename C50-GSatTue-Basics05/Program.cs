@@ -15,10 +15,18 @@
 
             #region Question 2
 
-            Book book=new Book();
-            Console.WriteLine(book.copiesInStock);
+            //Book book=new Book();
+            //Console.WriteLine(book.copiesInStock);
 
             // yes,beacause you can access internal members in the same project of the class.
+
+            #endregion
+
+            #region Question 3
+
+            Book book = new Book();
+            book.Title = "C# Basics";
+            Console.WriteLine(book.Title);
 
             #endregion
         }
