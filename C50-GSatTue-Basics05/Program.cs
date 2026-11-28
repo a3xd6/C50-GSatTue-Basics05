@@ -71,14 +71,14 @@
 
             #region Question 9
 
-            string genreText = "Mystery";  
+            //string genreText = "Mystery";  
 
-            bool isparsed=Enum.TryParse<Genre>(genreText, out Genre genre);
+            //bool isparsed=Enum.TryParse<Genre>(genreText, out Genre genre);
 
-            if(isparsed)
-                Console.WriteLine(genre);
-            else
-                Console.WriteLine("Unknown genre");
+            //if(isparsed)
+            //    Console.WriteLine(genre);
+            //else
+            //    Console.WriteLine("Unknown genre");
 
             #endregion
         }
