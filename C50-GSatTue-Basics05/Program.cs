@@ -40,12 +40,19 @@
 
             #region Question 5
 
-            Console.WriteLine((int)Genre.Fiction);
-            Console.WriteLine((int)Genre.NonFiction);
-            Console.WriteLine((int)Genre.Science);
-        
+            //Console.WriteLine((int)Genre.Fiction);
+            //Console.WriteLine((int)Genre.NonFiction);
+            //Console.WriteLine((int)Genre.Science);
+
 
             #endregion
-    }
+
+            #region Question 6
+
+            int genreNumber = 1;
+            Console.WriteLine((Genre)genreNumber);
+
+            #endregion
+        }
     }
 }
