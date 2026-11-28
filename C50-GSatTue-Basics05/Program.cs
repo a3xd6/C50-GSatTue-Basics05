@@ -12,6 +12,15 @@
             // compiler gives error, because you cannot access private members outside its own class 
 
             #endregion
+
+            #region Question 2
+
+            Book book=new Book();
+            Console.WriteLine(book.copiesInStock);
+
+            // yes,beacause you can access internal members in the same project of the class.
+
+            #endregion
         }
     }
 }
