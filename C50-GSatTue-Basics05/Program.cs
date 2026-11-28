@@ -32,11 +32,20 @@
 
             #region Question 4
 
-            Book book = new Book();
-            book.genre = Genre.Science;
-            Console.WriteLine(book.genre);
+            //Book book = new Book();
+            //book.genre = Genre.Science;
+            //Console.WriteLine(book.genre);
 
             #endregion
-        }
+
+            #region Question 5
+
+            Console.WriteLine((int)Genre.Fiction);
+            Console.WriteLine((int)Genre.NonFiction);
+            Console.WriteLine((int)Genre.Science);
+        
+
+            #endregion
+    }
     }
 }
