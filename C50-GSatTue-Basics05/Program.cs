@@ -24,9 +24,17 @@
 
             #region Question 3
 
+            //Book book = new Book();
+            //book.Title = "C# Basics";
+            //Console.WriteLine(book.Title);
+
+            #endregion
+
+            #region Question 4
+
             Book book = new Book();
-            book.Title = "C# Basics";
-            Console.WriteLine(book.Title);
+            book.genre = Genre.Science;
+            Console.WriteLine(book.genre);
 
             #endregion
         }
